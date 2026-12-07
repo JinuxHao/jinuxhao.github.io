@@ -1,9 +1,7 @@
 ---
 layout: default
 ---
-# 个人主页
-
-## 关于我
+# Personal Website
 
 我是遥感科学与技术专业的硕士生。
 
