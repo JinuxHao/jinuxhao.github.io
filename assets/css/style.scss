@@ -1,0 +1,68 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+// 在 Cayman 样式之后应用设置，保留主题自带的布局、代码和表格样式。
+.page-header {
+  position: relative;
+  isolation: isolate;
+}
+
+.banner-image,
+.page-header--with-image::before {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.banner-image {
+  z-index: -2;
+  object-fit: cover;
+  object-position: {{ site.banner_position | default: 'center' }};
+}
+
+// 只在设置了图片时加遮罩，避免影响主题原本的渐变背景。
+.page-header--with-image::before {
+  z-index: -1;
+  content: "";
+  background: #000;
+  opacity: {{ site.banner_overlay | default: 0.58 }};
+}
+
+.page-header--with-image .project-tagline {
+  opacity: 1;
+}
+
+.profile-avatar {
+  display: block;
+  width: clamp(4.5rem, 7vw, 6rem);
+  height: clamp(4.5rem, 7vw, 6rem);
+  margin: 0 auto 1rem;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+// 仅覆盖正文区域，横幅仍使用 Cayman 的标题排版。
+.main-content {
+  font-family: {{ site.body_font_family | default: 'inherit' }};
+  font-size: {{ site.body_font_size | default: '1rem' }};
+  line-height: {{ site.body_line_height | default: 1.7 }};
+  color: {{ site.body_text_color | default: '#303b43' }};
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6 {
+  color: {{ site.body_heading_color | default: '#157878' }};
+}
+
+.main-content a {
+  color: {{ site.body_link_color | default: '#1e6bb8' }};
+}

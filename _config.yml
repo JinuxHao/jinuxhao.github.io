@@ -1,6 +1,30 @@
 theme: jekyll-theme-cayman
+
+# 网站信息
 title: Jinux Hao
 description: 遥感科学与技术
 lang: zh-CN
 show_downloads: false
-logo: /assets/usa-houses.jpg
+
+# 横幅图片。把图片放到 assets/ 下，再填写对应路径。留空则显示 Cayman 的蓝绿渐变。
+banner_image: /assets/usa-houses.jpg
+# 图片铺满横幅时的裁切位置，例如 "center top" 或 "center 60%"。
+banner_position: "center center"
+# 黑色遮罩的透明度，取值 0 到 1。照片越亮，可把数值调得越高。
+banner_overlay: 0.58
+
+# 头像图片。上传后取消下一行注释，路径按实际文件名填写。
+# avatar_image: /assets/avatar.jpg
+# 头像的替代文字，供屏幕阅读器使用。
+avatar_alt: Jinux Hao 的头像
+
+# 正文外观。字体按先后顺序匹配，靠后的字体用于回退。
+body_font_family: '"Open Sans", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif'
+# 字号可以用 rem 或 px。浏览器默认设置下，1rem 通常是 16px。
+body_font_size: 1.125rem
+body_line_height: 1.7
+# 十六进制颜色请保留引号，避免 YAML 把 # 当作注释。
+body_text_color: "#303b43"
+# 正文区域的各级标题和链接颜色分别设置。
+body_heading_color: "#157878"
+body_link_color: "#1e6bb8"
